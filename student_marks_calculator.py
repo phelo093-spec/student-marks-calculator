@@ -29,7 +29,7 @@ for student_number in range(number_of_students):
     
     averages.append(rounded_average)
     
-    if rounded_average < 30.00:
+    if rounded_average < 50.00:
         print("Fail")
     elif rounded_average >= 80:
         print("Pass with Distinction")
